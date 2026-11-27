@@ -13,7 +13,7 @@ last_modified_date: Nov 7 2026 20:02
 <link rel="stylesheet" type="text/css" href="/assets/css/index.css">
 <script src="/assets/javascript/index.js"></script>
 
-## Coursework 
+# Coursework 
 
 This page contains the coursework I have completed during my time at Indiana University.  
 

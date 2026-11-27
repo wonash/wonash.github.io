@@ -5,6 +5,8 @@ nav_order: 6
 permalink: /contact/
 ---
 
-## Contact 
+# Contact 
 
-> Section is work in progress! 
+## Contact Me 
+
+[Email](mailto:ashleywon123@gmail.com) · [GitHub](https://github.com/wonash) · [LinkedIn](https://www.linkedin.com/in/ashleywon/)

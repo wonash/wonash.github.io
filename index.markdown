@@ -9,10 +9,10 @@ permalink: /
 
 ---  
 
-## Welcome! 
+# Welcome! 
 
 Hi there! My name is **Ashley Won** and I am a student from **Indiana University Bloomington (IUB)** pursuing a bachelors degree in **computer science**! 
 
 This website contains information about myself and my involvement at IU.
 
-Want to get in touch? Feel free to [contact](/contact/) me, or check out my [resume](/assets/images/about/ashleywon_resume.pdf)!  
+Want to get in touch? Feel free to [contact](/contact/) me, or check out my [resume](/assets/ashleywon_resume.pdf)!  

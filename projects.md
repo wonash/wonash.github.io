@@ -5,6 +5,6 @@ nav_order: 3.5
 permalink: /projects/
 --- 
 
-## Projects 
+# Projects 
 
 > Section is work in progress! 
