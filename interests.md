@@ -19,3 +19,5 @@ I also enjoy playing a variety of video games, ranging from platformers and puzz
 Photography is another way for me to record my experiences and preserve memories. Throughout my years at university, I have collected all sorts of photographs, capturing events and phenomena such as solar eclipses, blood moons, the Northern Lights, and everyday storms.
 
 As part of my computer science degree, I took several courses on discrete math and mathematical proofs. It was my first exposure to the branch of math, and I found it interesting how fundamental computer science concepts build off them. In addition, I am interested in web development and design. 
+
+I am a fan of Wikipedia, and interested Wikipedia editing in hosting personal wiki sites. 
