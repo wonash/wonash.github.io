@@ -12,6 +12,9 @@ last_modified_date: Nov 25 2026 19:30 EST
 
 # Experience
 
+<br>
+![ETEC Building at UAlbany](/assets/experience_assets/ualbany.webp)
+
 ## Research
 
 ### Research Experiences for Undergraduates: Atmospheric Research and Engineering Solutions for Climate Change and Environmental Challenges
@@ -26,9 +29,9 @@ I plan to attend the [ASHRAE 2027 Winter Conference](https://www.ashrae.org/conf
 
 ## Awards
 
-### SC26 Student Cluster Competition: 1st among U.S. teams, 9th of 28 worldwide
+### SC26 Student Cluster Competition: 1st among U.S. teams, 11th of 28 worldwide
 
-In November 2026, I competed at SC26 in Chicago with Indiana University's team, Hoosier Performance LINPACK, in the SCC Connect Student Cluster Competition. We scored 75.8/100, placing 9th of 28 teams worldwide and 1st among U.S. teams.
+In November 2026, I competed at SC26 in Chicago with Indiana University's team, Hoosier Performance LINPACK, in the SCC Connect Student Cluster Competition. We scored 75.8/100, placing 11th of 28 teams worldwide and 1st among U.S. teams.
 
 A teammate and I were responsible for the Weather Research and Forecasting (WRF) task, a simulation of the July 2025 Texas Hill Country flood event. We ran a 12-hour, three-domain nested forecast at 9, 3 and 1 km resolution centered on Kerrville, TX. We then compared the modeled rainfall against gauge observations at Kerrville Municipal Airport. 
 

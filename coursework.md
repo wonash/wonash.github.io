@@ -15,7 +15,7 @@ last_modified_date: Nov 7 2026 20:02
 
 # Coursework 
 
-This page contains the coursework I have completed during my time at Indiana University.  
+This page contains the coursework I have completed during my time at Indiana University. 
 
 ## Computer Science Bachelors 
 
@@ -94,3 +94,8 @@ This page contains the coursework I have completed during my time at Indiana Uni
 ](https://iuearth.com/a339/) 
     - [Presentation Poster
 ](/assets/coursework/a339_poster.pdf) 
+
+## Other 
+
+ - SOAD-A102: Drawing
+    - [Course Portfolio](https://aswon.myportfolio.com/work)
