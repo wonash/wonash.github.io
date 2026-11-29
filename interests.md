@@ -7,6 +7,9 @@ permalink: /interests/
 
 # My Interests 
 
+<br>
+![Sunset](/assets/sunset.jpg)
+
 I have a lifelong history of expressing myself through writing and art. I enjoy storytelling, character design, and art theory, which complement my other interests.
  
 Before attending university, I spent my free time learning about atmospheric science and reading about historic weather events and case studies. In particular, I have been intrigued by tropical cyclones, from their development, history, statistics, to the efforts made by the scientific community to document and understand them. 
