@@ -6,7 +6,7 @@ permalink: /about/
 
 last_edit_timestamp: true
 last_edit_time_format: "%b %e %Y at %I:%M %p"
-last_modified_date: Nov 24 2025 19:26 
+last_modified_date: Nov 24 2026 19:26 
 
 --- 
 
