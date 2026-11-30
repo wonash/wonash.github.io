@@ -20,4 +20,4 @@ Photography is another way for me to record my experiences and preserve memories
 
 As part of my computer science degree, I took several courses on discrete math and mathematical proofs. It was my first exposure to the branch of math, and I found it interesting how fundamental computer science concepts build off them. In addition, I am interested in web development and design. 
 
-I am a fan of Wikipedia, Wikipedia editing and hosting personal wiki sites. 
+I am a fan of Wikipedia and hosting personal wiki sites. 
